@@ -1,8 +1,14 @@
-nRCXZZ43iqF5MZzhm1S7nlWXciPNdHUDn+QMzEANMyGsvex7Dw7+ePvUy9961qpnFZfoYTPu9yLEY9aNN6QTx25jNhTOIGvJpLtTfx5Bntw4xbftuyZCQqlgryZ9KAuGEa7ueA+FetdWU7e+iWl/QtRyb66BNwW7tdM4Mqw3XwEiumOOGeOyOVVFeYYb79ExryzKcnkU9KQjXEDZsl37HAwBMBfFGQAWIfQTCvcbgQEJUtLkCg5VUg4PiH2HzH5wk1AGLxjfHyvep7xkb/vlqWi9YAAzwKNDg+iEIFB1m1DDhgf71pctAlkgxQCoZZHJ6Z6LLQits0ug/+v1OnhFiq5IhmauWf+sVaLnvo95DDVjPBeFsO8yaAfm0TsRIhYi8agcI6yX/JlUNAGay/rLt/MdyweZxZyjjZSL764Z+ZoB9FVWRePCGknqBHI7cHdT9wONcj2HW0/6ykFJNxLj/pVIEHwlC7wLRk8bsd8lN2Dx3FAeFcLQ6DPZRSjENk0B
+IihIG8cOWuanvHIZuanee9eM0BX7xMtO15PkUQS+c0bZjI38lk6v3Eqr5zJAFg1Krhm0wBP0teUO4CtpeG2ib0tGur6DyOLFili7vNMQlueTit8i1t+0Ho4nAU+e+sfNv2HNRUIseM+96ugMPEjyyZZVA2Qu3+cN4RiV0qJvk88YZQ6hIHl0kGtJ4v1kawo3d77SaLug1p17w6hSj+iiy+EEiiw2CLU8802YBQ7SUz/OCwV5EYiY7qtIyyjvSIbxjI8trmvxA16g7xqv7soaJQWupOggbcUcZpz183VZEGWEleI6fDF3MZQwcYuE6ARZTjmuBemo/+oWUN7EOn+kfjJ3VhUn7tI3s2jxFm31OMQbiAU0qwgBxqX5NdSxVqSDtnqo1f/dlRR++zvzUPmUGEk/WOEriTb0HTxiU+jjNd0eWs2irw6Dz4GYQ+3jkAlyu16P6xDxaa7sju1KGXo1HjO1TuDlxL/jBPhLKT90DDmENV0J4YZoRHTg4tT47CbZ
 pl.goldcut.teraz
-6
-0.6
-Coqpq6NXwt8yG7r4MhIkT5nnK28VcfyPLpbs2pn0H4s=
+7
+0.7
+eCw8M7+LKV/5Mg57vd6CnLX76nr5licbMJUKc6hszoI=
+0.7
+• Dodawaj, edytuj i odhaczaj zadania bezpośrednio pod planem dnia.
+• Wybierz „Połącz z Google” i użyj identyfikatora konfiguracji 0.7 oraz konta właściciela.
+• Lista odświeża się po powrocie i co 15 sekund w otwartej aplikacji. Zapis wymaga internetu.
+• Po zakończeniu bloku zobaczysz propozycję zadania. Kalendarz pozostaje tylko do odczytu.
+
 0.6
 • „Otwórz listę” zapamięta wybraną przeglądarkę. Jeśli Chrome otwiera złe konto, wybierz Samsung Internet i zaloguj się tam tylko na konto z planem.
 • Możesz później zmienić przeglądarkę pod listą. Zapisany adres pozostaje bez zmian.
