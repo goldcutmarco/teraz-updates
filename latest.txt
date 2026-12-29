@@ -1,8 +1,15 @@
-pRSsdhif8j0qArlK/x5vOqFO8ItA9G+V622gCI7JNfYPI/FkkxLrv035aqz+RXSgmVmC7SJPJjCELo97OUoGKVBqO+H2W0EPdGNEVLJ1FddxLOPYszjrBD8vI8eq9u6F8iwOXaMbRjLLm37BUSZkrsc/4vsdbxlk30IJUbh2M1DdjbdjpFiCZDsHU4nN0NMqScqC+oPqeSxHOgjlNSwkqQc9a4E/ynq/+M/H0JC+DabZiQP0lIQNJNfz6zU/54ZoDhj7tpvyrRoEk77eyI8MU/zVka3DS0JeSkzSW05cqztLnszGQ2aOzhYSO6nF0Z/V15+rBUao5pASEZq+1f8O/hjjAn1KPnTrcGdiI7iamHdcjjddUVy3/pbPKfIndRbApZH65F7dC1abNc+Onp6jKS92X3ARjLI/pozNnbnm9MRSAH/Hr7njn1aF48VSShg/tb6iblZJKjSkzBCaTsMYgks2F1Px2QrLq7fzBWNqBzYCnq3AuAPPAdF/Pdw2eV1y
+o0FI5EN7Dn613a9SPYnFA/ndOO+fQbOm023Ph8tTkQfycFkp3cQipJqS1Oqn7GckyVqB0nBIkHy97qCPnEuTg/sACsSP1kcusnLzw5a4hd4QEZFtWccgHdZz6LVhMvtedVuq2JRFavC8e3a6h8x5Yy0zFTF0knoMpiM0ljvMMaL//ZR40z9jyXod48oatoDZXJ0auohfGETb5vpo8+6MXOaDP3FTmmX9/WpKL8q3UQMtidHZVcGbLKUAwHI1BUC2c+mF6hNiqDWePmxKj5263xX7D54YaaZCggzMU04eE9PlYNMAW65JuQt5nJ8wr1krbXi7Sk1blP8Outh892M96L4fzBSoHx0wiilh/jdaEFXXl+tQQQrHC1dgTv3icIhgtL/BWIZZO+CShJeElVnCvqxwEviE7aIkgpYP8sf/CPFC/47YVBgNtFe5YT159sE0qxnGe5bxMAS/i5M29eblGtsXL0PI2HbFyvPM0MXpVTpClxLBzvf6lLa5h+5ZEgTx
 pl.goldcut.teraz
-4
-0.4
-dlCW3p2AetJ1Hc5sq/V4NiHcZzcZdimhQUrrVCPwbi4=
+5
+0.5
+yBDhGtXsAicpn87pFe2cPBa7+HZQe+LFEfM2QSu1Rag=
+0.5
+• Prywatna lista „Do zrobienia” pod planem dnia w widoku Google na obu urządzeniach.
+• W TERAZ dotknij „Otwórz listę” i wklej raz prywatny adres planu z komputera.
+• Zakończ blok w widoku wspólnym, by zobaczyć propozycję zadania.
+• Możesz ukryć tytuły w widżecie i powiadomieniu, zachowując licznik i pasek postępu.
+• Ograniczony dostęp lokalnego widoku do Androida. Aktualizacje przez domowe Wi-Fi tylko ręcznie.
+
 0.4
 • Większy, wyśrodkowany licznik i elastyczny układ widżetu TERAZ.
 • Pasek postępu z procentem oraz godzinami początku i końca.
