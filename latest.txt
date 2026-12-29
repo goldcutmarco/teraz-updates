@@ -1,0 +1,15 @@
+iC3f1AAuJYM8V0+oOE9T5jbT+T73m5JdCZN7OB0BPiyKbvk172oG3qUtxtzc1Xdibgosl4f7SNQYtdmlBFtsMwJnXOeri2yvJnz13bODkCVVGIbW0vMh0CFIABUSs13yYrOGaw3gUISFewO7pGEDqeaEsjqnCrmbysa4TCp7SeKOMhObVKAkxb8Ej7Zim9WMpSG4OlJOfeA5RwgGVMERMw7dR4/IL3SSqVIAw+kOC1HffW0AkLbTzSA2p7de0rF/rLEq37jyFklJr2SnzPBybKKRn9AKHuwfq4i2WClOf1RN584OXOtgGTzgxnpeFQklZKsjAuhw0wvbWvChru1SBe/EWyBKKnyKVcHsKVkV6b2eezfk8WLtkAmWpH0t4GyuCOZYxfzPgN19uKAJ1erX9Yg6Lp9OkFp4S+NglgHC9jwuoLaf8SbIwoMt39yC0TlTCUoPGycLSBelre/XsAVdLmzwsfxnnzQjaIl0iBezhBIlP9v8PFPUdD/HUsZxEpml
+pl.goldcut.teraz
+3
+0.3
+DrA4v2vAwqCG5dlelsoPU6m1T3VLLI7bvB4G+CzArsA=
+0.3
+• Automatyczne sprawdzanie wydań po otwarciu aplikacji i sprawdzanie ręczne.
+• Pobieranie podpisanych aktualizacji z weryfikacją przed instalacją.
+• Wybór kalendarza Google na urządzeniu.
+
+0.2
+• Widżet, licznik na blokadzie i podgląd kalendarza.
+
+0.1
+• Plan dnia, odliczanie i tryb skupienia.
