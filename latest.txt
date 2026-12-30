@@ -1,8 +1,14 @@
-IihIG8cOWuanvHIZuanee9eM0BX7xMtO15PkUQS+c0bZjI38lk6v3Eqr5zJAFg1Krhm0wBP0teUO4CtpeG2ib0tGur6DyOLFili7vNMQlueTit8i1t+0Ho4nAU+e+sfNv2HNRUIseM+96ugMPEjyyZZVA2Qu3+cN4RiV0qJvk88YZQ6hIHl0kGtJ4v1kawo3d77SaLug1p17w6hSj+iiy+EEiiw2CLU8802YBQ7SUz/OCwV5EYiY7qtIyyjvSIbxjI8trmvxA16g7xqv7soaJQWupOggbcUcZpz183VZEGWEleI6fDF3MZQwcYuE6ARZTjmuBemo/+oWUN7EOn+kfjJ3VhUn7tI3s2jxFm31OMQbiAU0qwgBxqX5NdSxVqSDtnqo1f/dlRR++zvzUPmUGEk/WOEriTb0HTxiU+jjNd0eWs2irw6Dz4GYQ+3jkAlyu16P6xDxaa7sju1KGXo1HjO1TuDlxL/jBPhLKT90DDmENV0J4YZoRHTg4tT47CbZ
+Uy0Z8eMXoDms1dhGypZTsZ/eC/eVLCVY5AxCRBrN05DCVPA2+xJpJ/M7OkPOK9WwjoKOf/CK2Vg8pkW4++GzpBCtazSkX1QGvmUJKZ/VRmpQA6xbpzNQn468L+AC1aMtsybu036ktTODNtQWeZN1QgZSzhVgcTcWTMQKtlEHNnKs1T31E/8KCFfUIN1rnn+Tui6WXMZsNQrI+pqhsSi7RM88qmNIEvaT5u0/BnROMLAmcMx2Twp7pzZzYaYbIcBi1VCYow0rTlLnbq+uUYLv728r6aU580DMQLXm8Y4Y5ddyb2G/253EZVWAUWKmnXSclGLUKi9+ZDVOXhEpltmYsbKgiBW6jKXdJ1ft7w1a2mZ4UILhYO3lOCDITVGA5+SawgR6cgiz/jaAObV0iVh7plgpuAvQDoepgKYX9dymaLt3w7kKm8A/GrvI0fXZS7PBWFbBRYmxzguKLMIWX26wO8AYwzIzekt7dmJw6NJs4uO3hkd+hgElFES4bTIrqIE+
 pl.goldcut.teraz
-7
-0.7
-eCw8M7+LKV/5Mg57vd6CnLX76nr5licbMJUKc6hszoI=
+8
+0.8
+DFjXF3WsM7LWp8BaWe/3cFFzMWFIyxNPSlUjQ9RJuuU=
+0.8
+• Przełączaj Teraz i Zadania. Ustawienia oraz aktualizacje są pod zębatką.
+• Potwierdź dostęp do Google Tasks w zakładce Zadania. Przesuwaj listy w bok.
+• Wklej po jednym zadaniu w wierszu i dotknij strzałki. Ukończone możesz przywrócić.
+• Po zakończeniu bloku wybierz jedną z dwóch propozycji bez daty.
+
 0.7
 • Dodawaj, edytuj i odhaczaj zadania bezpośrednio pod planem dnia.
 • Wybierz „Połącz z Google” i użyj identyfikatora konfiguracji 0.7 oraz konta właściciela.
